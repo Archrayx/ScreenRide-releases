@@ -1,0 +1,20 @@
+# This repository is intended only for public documentation and release metadata.
+# Upload approved APKs as Release assets, never as source-tree files.
+*.apk
+*.aab
+*.apks
+*.jks
+*.keystore
+*.key
+*.pem
+*.pfx
+.env
+.env.*
+**/.learn/
+**/a.learn/
+**/bin/
+**/obj/
+.local/
+ScreenRide/
+ScreenRideAuto/
+*.log
