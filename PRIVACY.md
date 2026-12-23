@@ -1,6 +1,6 @@
 # Privacy information
 
-This describes the current ScreenRide 1.1 application. Other software used with it has its own behavior and policies.
+This describes the ScreenRide 1.1.1 public preview. Other software used with it has its own behavior and policies.
 
 ## Screen sharing
 
@@ -19,6 +19,8 @@ Screenshots and logs you choose to post on GitHub or elsewhere may become public
 Shizuku and KingInstaller are separate tools, obtained from their own official distributions. Review their permissions and documentation before use. Shizuku access is granted to KingInstaller for the installation process; the current ScreenRide app does not request Shizuku access for mirroring.
 
 Download and support hosting may process information according to the hosting provider's policies. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+The public download page includes an optional Cash App support link. Payments take place through Cash App, under its own policies; ScreenRide does not collect payment credentials or process payments inside the app.
 
 ## Stop sharing
 

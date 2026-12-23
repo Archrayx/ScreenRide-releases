@@ -6,7 +6,11 @@ Your phone, on your car screen. ScreenRide is an independent Android app with si
 
 **New phone? [Start with the complete setup guide →](docs/INSTALLATION.md)** It covers downloading the required apps, install permissions, Developer options, Shizuku pairing, KingInstaller, and the first car connection. Each phone needs its own setup.
 
-**APK availability:** no public APK release is available yet. If the maintainer already sent you a test APK, follow the guide with that file. Future public downloads will appear under [Releases](https://github.com/Archrayx/ScreenRide-releases/releases). The application source remains private.
+**[Download ScreenRide 1.1.1 APK →](https://github.com/Archrayx/ScreenRide-releases/releases/download/v1.1.1/ScreenRide-1.1.1.apk)** · [Release notes and checksums](https://github.com/Archrayx/ScreenRide-releases/releases/tag/v1.1.1)
+
+This is the first public preview for **64-bit Android devices**. Install through the guide below so Android Auto can discover it. Earlier privately shared test builds used a different signing key; read the [migration instructions](docs/INSTALLATION.md#moving-from-a-private-test-build) before replacing one. The application source remains private.
+
+**Want an AI assistant to help? [Copy the installation prompt →](docs/AI_SETUP.md)** It walks you through setup and lets a capable agent help with downloads and computer steps. Android permissions, authentication, and screen-sharing consent still need your participation.
 
 > Use ScreenRide only while safely parked and where permitted by law. This version does not automatically stop mirroring when the vehicle moves. Read the [disclaimer](DISCLAIMER.md) before installing.
 
@@ -25,7 +29,7 @@ Installing only the ScreenRide APK may leave it missing from the car's launcher.
 
 **[Follow the installation guide →](docs/INSTALLATION.md)**
 
-Use an Android Auto-compatible phone and vehicle. Google's current Android Auto requirement is **Android 11 or newer**. ScreenRide's technical minimum of Android 8.0 does not establish current Android Auto compatibility. Root, Android Studio, and a desktop emulator are not required for the documented phone-only setup. [Android Auto requirements](https://support.google.com/androidauto/answer/6348019?hl=en)
+Use an Android Auto-compatible phone and vehicle with a **64-bit Android system** (ARM64 for phones; x86_64 for compatible test devices). This APK does not support 32-bit-only devices. Google's current Android Auto requirement is **Android 11 or newer**. ScreenRide's technical minimum of Android 8.0 does not establish current Android Auto compatibility. Root, Android Studio, and a desktop emulator are not required for the documented phone-only setup. [Android Auto requirements](https://support.google.com/androidauto/answer/6348019?hl=en)
 
 Shizuku is used for the installation procedure, not ScreenRide's normal mirroring. This is not a Google Play download or a Google-approved installation method.
 
@@ -52,7 +56,11 @@ If setup fails, [open an issue](https://github.com/Archrayx/ScreenRide-releases/
 
 Support is best-effort. There is no guaranteed response time or compatibility promise.
 
-<!-- Optional donation/support link is intentionally unset. Add only the owner's verified destination when requested. -->
+## Support development
+
+If ScreenRide is useful to you, you can [support development on Cash App](https://cash.app/$Archrayx) — **$Archrayx**.
+
+Contributions are optional. ScreenRide remains free to download; contributing does not purchase features, guaranteed compatibility, or priority support.
 
 ## About this distribution
 

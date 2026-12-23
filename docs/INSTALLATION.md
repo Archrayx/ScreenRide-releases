@@ -1,6 +1,6 @@
 # ScreenRide setup — start here on a new phone
 
-[Home](../README.md) · [Troubleshooting](#troubleshooting) · [Disclaimer](../DISCLAIMER.md)
+[Home](../README.md) · [AI setup prompt](AI_SETUP.md) · [Troubleshooting](#troubleshooting) · [Disclaimer](../DISCLAIMER.md)
 
 You must set up **each phone separately**. Copying ScreenRide's APK from another phone or computer does not install KingInstaller, start Shizuku, authorize debugging, or transfer Android's screen-sharing permission.
 
@@ -11,12 +11,22 @@ You must set up **each phone separately**. Copying ScreenRide's APK from another
 | Item | Where to get it / why you need it |
 | --- | --- |
 | Android Auto-compatible phone and car | First confirm ordinary Android Auto works. Google's current requirement is Android 11 or newer; Android Auto is integrated into supported phones. Search your phone's Settings for **Android Auto**. [Google's requirements](https://support.google.com/androidauto/answer/6348019?hl=en) |
-| ScreenRide APK | Use the APK supplied directly by the maintainer, or an APK in [ScreenRide Releases](https://github.com/Archrayx/ScreenRide-releases/releases) when one is published. **There is no public APK release yet.** GitHub's **Code → Download ZIP** is documentation, not an installable app. |
+| ScreenRide APK | [Download ScreenRide 1.1.1](https://github.com/Archrayx/ScreenRide-releases/releases/download/v1.1.1/ScreenRide-1.1.1.apk), the first public preview. [Release notes and SHA-256 checksums](https://github.com/Archrayx/ScreenRide-releases/releases/tag/v1.1.1). Requires a **64-bit Android system** (ARM64 or x86_64); 32-bit-only devices are unsupported. GitHub's **Code → Download ZIP** is documentation, not an installable app. |
 | KingInstaller | [Official releases](https://github.com/fcaronte/KingInstaller/releases/latest). Helps install ScreenRide so Android Auto can discover it. |
 | Shizuku, if needed | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) or [official download choices](https://shizuku.rikka.app/download/). Used by KingInstaller's alternative installation method. |
 | Wi-Fi for Shizuku's phone-only setup | Connect the phone to a trusted Wi-Fi network while pairing and starting Shizuku. Wireless debugging is separate from wireless Android Auto. |
 
 Use the **main/personal profile** you normally use with the car for all three apps. A work profile, system clone, or secondary user can have separate apps and permissions. Root, Android Studio, and the Desktop Head Unit computer program are not needed for this guide.
+
+### Moving from a private test build
+
+Public 1.1.1 uses a dedicated ScreenRide release signing key. Earlier privately shared 1.1 APKs used an Android debug key, so Android cannot install this public APK over them. **New users can skip this section.**
+
+If you have one of those test builds, stop mirroring and note your wallpaper choice first. You can keep your current working build, or explicitly choose to uninstall it and install the public APK through KingInstaller. Uninstalling removes ScreenRide's saved preferences and local diagnostics; you will need to select your wallpaper and approve sharing again. An AI assistant should explain this and wait for your choice before uninstalling anything. Future public updates will retain the release key for normal updates.
+
+### Check the download, if using a computer
+
+Download `SHA256SUMS.txt` from the **same release** as the APK. In the folder containing the APK, Windows PowerShell users can run `Get-FileHash .\ScreenRide-1.1.1.apk -Algorithm SHA256`; macOS users can run `shasum -a 256 ScreenRide-1.1.1.apk`; Linux users can run `sha256sum ScreenRide-1.1.1.apk`. The result must match that APK's line in the checksum file. If it differs, do not install that file. A checksum checks downloaded bytes; it is not a compatibility guarantee or a Google endorsement. No computer is required for the phone-only setup below.
 
 ## 1. Download and install KingInstaller
 
@@ -113,14 +123,15 @@ Once installation is finished, you can turn debugging off if you no longer need 
 
 | Where you are stuck | Next check |
 | --- | --- |
-| Cannot find an installable download | Expand **Assets** on a GitHub release and choose `.apk`, not a source archive. ScreenRide has no public APK yet; use only a build supplied by the maintainer until one is published. |
+| Cannot find an installable download | Use the **Download ScreenRide 1.1.1** link above, or expand **Assets** on its release and choose `.apk`, not a source archive. |
 | Android says this source cannot install apps | Follow the prompt to allow the specific browser, file manager, or KingInstaller. These are separate per-app permissions. |
 | Wireless debugging is missing or disabled | Check Android version, Wi-Fi, and phone/work-profile restrictions. Use the computer-assisted route if supported. |
 | Pairing succeeds but installation says Shizuku is unavailable | Tap **Start** in Shizuku, verify **Running**, and authorize KingInstaller. |
 | ScreenRide is absent from Customize launcher | Confirm the main profile, APK selection, and installation completion. Try the device-appropriate method above, then close/reopen Android Auto settings. |
 | Shizuku installation fails on Samsung | The current KingInstaller guide recommends Classic on Samsung Android 16/17. Do not assume Shizuku works on every manufacturer. |
 | It works in the computer DHU but not the car | Desktop validation differs from vehicle validation; check the actual phone's installation route and launcher list. |
-| Android reports an update/signature conflict | Updates require the same package ID and signing key. Ask the maintainer about migration; do not uninstall automatically, because that removes app preferences. |
+| Android reports an update/signature conflict | Read [Moving from a private test build](#moving-from-a-private-test-build). The public release key differs from old debug-signed test builds. Do not uninstall automatically, because that removes app preferences. |
+| Android says the APK is incompatible | This build needs a 64-bit Android system (ARM64 or x86_64) and the Android version above. A 64-bit processor running a 32-bit Android system is not sufficient. |
 | The old interface remains after updating | Reselect the new APK in KingInstaller; replacing a file alone may leave its old selection cached. |
 | Only certain content is black | Android or the content provider can block screen capture. ScreenRide does not remove those protections. |
 
@@ -132,4 +143,4 @@ If it still fails, [open an issue](https://github.com/Archrayx/ScreenRide-releas
 
 Android Auto can use installation-source records when deciding which apps to display. In our successful Shizuku-assisted installation, Android recorded the system package installer as initiator and Play Store as installer of record. The APK was still the separately supplied ScreenRide APK; this does not mean Google downloaded, reviewed, licensed, or endorsed it. [Android installation-source definitions](https://developer.android.com/reference/android/content/pm/InstallSourceInfo)
 
-Our verified Shizuku test used a OnePlus CPH2749, Android 16, and Android Auto 17.9.664044. Other devices and later updates may behave differently. The 1.1 redesign passed local DHU start/stop, re-entry, wallpaper, and reconnect checks; final real-car and independent audio checks for that build were not established by those desktop tests. Read the [disclaimer](../DISCLAIMER.md) for limitations.
+Our verified Shizuku test used a OnePlus CPH2749, Android 16, and Android Auto 17.9.664044. Other devices and later updates may behave differently. The 1.1 redesign passed local DHU start/stop, re-entry, wallpaper, and reconnect checks. Public 1.1.1 packages that behavior with release signing, bundled notices, and removed debug metadata. It has not received a fresh real-car or independent audio test after packaging. Read the [disclaimer](../DISCLAIMER.md) for limitations.

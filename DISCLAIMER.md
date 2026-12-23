@@ -36,4 +36,4 @@ Screen sharing may reveal personal information to anyone who can see the vehicle
 
 ScreenRide's original source remains private. No open-source reuse license has been selected or granted for its original code or artwork. This notice does not grant source-code redistribution or modification rights. Third-party components retain their own licenses, which this notice does not replace or restrict. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
-Support is best-effort, with no promised response time, future features, or continued compatibility. No donation or payment channel is currently configured. Review the terms accompanying any eventual binary release before distribution.
+Support is best-effort, with no promised response time, future features, or continued compatibility. Voluntary contributions do not purchase features, guaranteed compatibility, or priority support. Review the terms accompanying each binary release before distribution.
