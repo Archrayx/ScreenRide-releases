@@ -20,7 +20,7 @@ Shizuku and KingInstaller are separate tools, obtained from their own official d
 
 Download and support hosting may process information according to the hosting provider's policies. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-The public download page includes an optional Cash App support link. Payments take place through Cash App, under its own policies; ScreenRide does not collect payment credentials or process payments inside the app.
+The public download page includes optional Cash App and Venmo support links. Payments take place through those services, under their own policies; ScreenRide does not collect payment credentials or process payments inside the app.
 
 ## Stop sharing
 

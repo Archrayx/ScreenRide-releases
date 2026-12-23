@@ -58,7 +58,7 @@ Support is best-effort. There is no guaranteed response time or compatibility pr
 
 ## Support development
 
-If ScreenRide is useful to you, you can [support development on Cash App](https://cash.app/$Archrayx) — **$Archrayx**.
+If ScreenRide is useful to you, you can support development through [Cash App — $Archrayx](https://cash.app/$Archrayx) or [Venmo — @Archrayx](https://account.venmo.com/u/Archrayx).
 
 Contributions are optional. ScreenRide remains free to download; contributing does not purchase features, guaranteed compatibility, or priority support.
 
